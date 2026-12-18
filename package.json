@@ -1,0 +1,10 @@
+{
+  "name": "daily-health-routine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "식단·칼로리·체성분·영양제 루틴을 한 번에 기록하는 데일리 건강 관리 웹앱",
+  "scripts": {
+    "dev": "npx --yes serve . -l 4173",
+    "start": "npx --yes serve . -l 4173"
+  }
+}
